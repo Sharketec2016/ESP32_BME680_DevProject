@@ -1,0 +1,18 @@
+### Module positions - created on 2026-01-06 21:03
+### Printed by pcb_positions plugin
+## Unit = mm, Angle = deg.
+## Pcb Height 51.250mm, Pcb Width 49.050mm [based on Edge bounding box]
+## Side : top
+## Board Aux Origin: 0.000mm ,0.000mm
+# Ref         Val                 Package                       PosX       PosY       Pin1_PosX  Pin1_PosY    Rot     Side      Type
+C14           10u                 C_0603_1608Metric             180.8500   -92.0125   180.8500   -92.7875      9.0    top       VIRTUAL
+H4            MountingHole        MountingHole_3.2mm_M3         184.7000   -80.9500   0.0000     0.0000        0.0    top       VIRTUAL
+R12           4k7                 R_0805_2012Metric             186.0875   -87.6500   187.0000   -87.6500     18.0    top       VIRTUAL
+H1            MountingHole        MountingHole_3.2mm_M3         142.7000   -80.9500   0.0000     0.0000        0.0    top       VIRTUAL
+H2            MountingHole        MountingHole_3.2mm_M3         143.2000   -124.3500  0.0000     0.0000        0.0    top       VIRTUAL
+H3            MountingHole        MountingHole_3.2mm_M3         184.2000   -124.3500  0.0000     0.0000        0.0    top       VIRTUAL
+R13           4k7                 R_0805_2012Metric             186.0875   -85.4500   187.0000   -85.4500     18.0    top       VIRTUAL
+SW2           SW_Nidec_CAS-120A1  Nidec_Copal_CAS-120A          184.6500   -96.2500   182.9000   -97.4000      9.0    top       VIRTUAL
+C13           100n                C_0805_2012Metric             178.2200   -92.0125   178.2200   -92.9625      9.0    top       VIRTUAL
+U5            BME680              Bosch_LGA-8_3x3mm_P0.8mm_Cl.. 184.8500   -91.4625   183.6500   -90.2750      0.0    top       VIRTUAL
+## End

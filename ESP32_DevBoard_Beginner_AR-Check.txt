@@ -1,0 +1,37 @@
+AR checking written on:
+'/home/matt/Documents/Electronic_Projects/ESP32_DevBoard_Beginner/ESP32_DevBoard_Beginner_AR-Check.txt'
+'action_menu_annular_check.py'
+version = 1.7.2
+Testing PCB for Annular Rings
+TH Pads >= 0.125 Vias >= 0.125
+PHD margin on PTH = 0.1
+
+AR Via violation of 0.1 at XY 165.25,112.4
+AR Via violation of 0.1 at XY 154.55,115.35
+AR Via violation of 0.1 at XY 167.7,112.4
+AR Via violation of 0.1 at XY 148.75,82.25
+AR Via violation of 0.1 at XY 140.55,104.75
+AR Via violation of 0.1 at XY 158.15,93.15
+AR Via violation of 0.1 at XY 155.95,102.65
+AR Via violation of 0.1 at XY 186.05,112.4
+AR Via violation of 0.1 at XY 163.75,118.8
+AR Via violation of 0.1 at XY 160.25,115.65
+AR Via violation of 0.1 at XY 159.4,107.9
+AR Via violation of 0.1 at XY 180.85,80.15
+AR Via violation of 0.1 at XY 158.8,108.45
+AR Via violation of 0.1 at XY 179.55,84.55
+AR Via violation of 0.1 at XY 164.45,111.85
+AR Via violation of 0.1 at XY 163.0,112.95
+AR Via violation of 0.1 at XY 149.65,87.55
+AR Via violation of 0.1 at XY 141.6,98.55
+AR Via violation of 0.1 at XY 168.7,91.95
+AR Via violation of 0.1 at XY 164.55,88.7
+AR Via violation of 0.1 at XY 156.55,93.45
+AR Via violation of 0.1 at XY 170.2,88.95
+AR Via violation of 0.1 at XY 171.8,97.35
+AR Via violation of 0.1 at XY 180.85,100.4
+AR Via violation of 0.1 at XY 168.6,102.55
+AR Via violation of 0.1 at XY 158.2,102.55
+VIAS that Pass = 0; Fails = 26
+TH PADS that Pass = 26; Fails = 0
+NPTH PADS that Pass = 0; Fails = 0
